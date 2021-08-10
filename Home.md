@@ -6,4 +6,5 @@ Releasing:
 4. `npm login --registry=https://npm.pkg.github.com`
 4. `git checkout main`
 5. `git merge --no-ff release/v0.2.0 -m "Merging release v0.2.0"
-6. `lerna publish --force-publish`
+6. `lerna publish --force-publish --no-push --yes from-package`
+7. ``
